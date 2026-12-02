@@ -43,7 +43,7 @@
       var cfg = {
         region: REGION,
         portalId: PORTAL,
-        formId: FORM,
+        formId: opts.formId || FORM,
         target: target,
         onFormSubmitted: function () {
           mark();

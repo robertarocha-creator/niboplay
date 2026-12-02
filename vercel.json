@@ -12,6 +12,15 @@
       ]
     },
     {
+      "source": "/ia-para-contadores-vendas",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
       "source": "/ia-para-contadores/index.html",
       "headers": [
         {

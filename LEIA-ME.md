@@ -27,6 +27,7 @@ Dentro desta pasta: `npx vercel --prod`
 | Página | Endereço |
 |---|---|
 | Landing page | `/ia-para-contadores` |
+| Landing page · Vendas (form 8bdc04b3…) | `/ia-para-contadores-vendas` |
 | Plataforma | `/ia-para-contadores/plataforma` |
 | Conecte o Nibo (MCP) | `/ia-para-contadores/aulas/conecte-o-nibo` |
 | Aula 1 · Fiscal | `/ia-para-contadores/aulas/fiscal` |
@@ -41,6 +42,8 @@ Dentro desta pasta: `npx vercel --prod`
 
 - **Inscrição:** formulário do HubSpot "Marketing | Conteúdos - Contador Curso de IA para contadores"
   (form `aa01c83e-e333-4c60-8f3a-688b3631685d`). Na landing page, depois do envio, leva para a plataforma.
+  A cópia de vendas (`/ia-para-contadores-vendas`) usa o form `8bdc04b3-ad7e-4641-b8f4-b1f5fc0b4c48`, também leva para a plataforma
+  e fica fora do Google (noindex, canônico apontando para a landing page principal).
   "Entrar na plataforma" e os cards de aula só levam direto a quem já se inscreveu neste navegador; os demais passam pelo formulário.
   No convite da plataforma (quem chega por link compartilhado), confirma sem sair da página. Configuração em `ia-para-contadores/js/inscricao.js`.
 - **Vídeos:** 6 aulas (Conecte o Nibo + 5 por setor), o Pacto e 18 vídeos curtos do YouTube (youtube-nocookie), com capítulos clicáveis nas aulas.
